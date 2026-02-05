@@ -1,0 +1,537 @@
+/* All common css start */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Barlow", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+}
+
+ul,
+ol {
+  list-style-type: none;
+}
+/* All common css end */
+
+/* Header part start */
+#header {
+  padding: 20px 0;
+  background: #1a1a1a;
+  border-bottom: 2px solid #262626;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul {
+  display: flex;
+  padding-top: 10px;
+}
+
+li a {
+  color: #e6e6e6;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 150%;
+  transition: 0.4s;
+}
+
+li a:hover {
+  padding: 14px 28px;
+  background: #262626;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.menubtn a {
+  padding: 15px 23px;
+  background: #9eff00;
+  color: #262626;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: 2px solid #9eff00;
+  transition: 0.4s;
+}
+
+.menubtn a:hover {
+  border: 2px solid #9eff00;
+  color: #9eff00;
+  background: transparent;
+}
+
+/* Header part end */
+
+/* Banner part start */
+#banner {
+  background: #1a1a1a;
+}
+
+.boxw {
+  padding-bottom: 220px;
+  position: relative;
+  background: url(../images/Background.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border: 1px solid #262626;
+}
+
+.honerow {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.honecol h1 {
+  font-size: 68px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 82px;
+}
+
+.conthobe {
+  padding: 20px 20px;
+  background: rgba(36, 36, 36, 0.5);
+  border: 2px solid #262626;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  margin: 0 auto !important;
+}
+
+.conthobe h6 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #ffffff;
+  padding: 10px 12px;
+  background: #262626;
+  border-radius: 8px;
+}
+
+.conthobe p {
+  font-size: 22px;
+  font-weight: 400;
+  color: #98989a;
+  padding: 0 8px;
+}
+
+.btnflex {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bannerbtn a {
+  padding: 15px 28px;
+  background: rgba(36, 36, 36, 20%);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: 2px solid #333333;
+  transition: 0.4s;
+}
+
+.bannerbtn a:hover {
+  border: 2px solid #9eff00;
+  color: #262626;
+  background: #9eff00;
+}
+
+.nam {
+  padding: 0;
+  position: relative;
+}
+
+.downbox {
+  background: rgba(36, 36, 36, 20%);
+  padding: 40px 0;
+  display: flex;
+  border: 1px solid #262626;
+  justify-content: center;
+}
+
+.whom {
+  padding-left: 40px;
+}
+
+.hang {
+  border-radius: 100px;
+  border: 2px solid #262626;
+  background: #1a1a1a;
+  padding: 10px 10px;
+  position: absolute;
+  top: -18%;
+  left: 43%;
+  margin-bottom: 10px;
+}
+
+.hang p {
+  font-size: 13px;
+  font-weight: 500;
+  color: #fdfffa;
+  display: inline-block;
+}
+
+/* Banner part end */
+
+/* Service part start */
+#service {
+  background: #1a1a1a;
+}
+
+.cback {
+  background: url(../images/service.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border: 1px solid #262626;
+}
+
+.ctext {
+  padding: 120px 250px;
+}
+
+.ctext p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #e6e6e6;
+  padding-top: 15px;
+}
+
+.ctext h3 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 58px;
+}
+
+.serviceitems {
+  padding: 30px;
+  background: #1a1a1a;
+  border: 1px solid #262626;
+}
+
+.serviceitems h4 {
+  font-size: 30px;
+  font-weight: 600;
+  color: #fff;
+  padding-top: 40px;
+  padding-bottom: 20px;
+}
+
+.serviceitems p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #e6e6e6;
+  line-height: 24px;
+}
+
+.servicebtn {
+  margin-top: 100px;
+}
+
+.servicebtn a {
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+  padding: 15px 140px;
+  background: #262626;
+  border-radius: 8px;
+  text-align: center;
+}
+/* Service part end */
+
+/* Why part start */
+#why {
+  background: #1a1a1a;
+}
+
+.wback {
+  background: url(../images/whyback.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border: 1px solid #262626;
+}
+
+.wtext {
+  padding: 120px 150px;
+}
+
+.wtext p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #e6e6e6;
+  padding-top: 15px;
+}
+
+.wtext h3 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 58px;
+}
+
+.whyitems {
+  padding: 50px;
+  background: #1a1a1a;
+  border: 1px solid #262626;
+}
+
+.whyitems p {
+  padding-top: 40px;
+  font-size: 18px;
+  font-weight: 400;
+  color: #e6e6e6;
+  line-height: 24px;
+}
+
+.whyu {
+  display: flex;
+  align-items: center;
+}
+
+.whyu h4 {
+  font-size: 26px;
+  font-weight: 500;
+  color: #fff;
+  padding-left: 20px;
+}
+
+/* Why part end */
+
+/* About part start */
+#about {
+  background: #1a1a1a;
+}
+
+.aback {
+  background: url(../images/aboutpart.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border: 1px solid #262626;
+}
+
+.atext {
+  padding: 120px 150px;
+}
+
+.atext p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #ededed;
+  padding-top: 15px;
+  line-height: 150%;
+}
+
+.atext h3 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 58px;
+}
+
+.aboutitems {
+  padding: 60px 50px;
+  background: #1a1a1a;
+  border: 1px solid #262626;
+}
+
+.aboutitems h4 {
+  font-size: 28px;
+  font-weight: 500;
+  color: #d8ff99;
+  line-height: 150%;
+}
+
+.aboutitems p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #e6e6e6;
+  padding-top: 25px;
+  line-height: 150%;
+  padding-bottom: 40px;
+}
+
+.reviewinfo {
+  display: flex;
+  padding: 15px;
+  background: rgba(36, 36, 36, 20%);
+  border: 1px solid #262626;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.reviername {
+  padding-left: 15px;
+}
+
+.reviername h4 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.reviername p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #666666;
+  padding: 0;
+}
+
+.reviewbtn {
+  padding-left: 145px;
+}
+
+.reviewbtn a {
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+  background: #262626;
+  padding: 12px 15px;
+  border-radius: 8px;
+}
+
+/* About part end */
+/* Qna part start */
+#qna {
+  background: #1a1a1a;
+}
+
+.qback {
+  background: url(../images/qna.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border: 1px solid #262626;
+}
+
+.qtext {
+  padding: 120px 350px;
+}
+
+.qtext p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #e6e6e6;
+  padding-top: 10px;
+  line-height: 150%;
+}
+
+.qtext h3 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 58px;
+}
+
+.qwaan {
+  padding: 40px 0;
+  background: #1a1a1a;
+  border: 1px solid #262626;
+}
+
+.qOne {
+  padding: 35px 35px;
+  background: #1a1a1a;
+  border: 1px solid #262626;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.wuuuu {
+  display: flex;
+  align-items: center;
+}
+
+.wuuuu h5 {
+  width: 300px;
+}
+
+.qHover {
+  padding: 35px 35px;
+  background: #1a1a1a;
+  border: 1px solid #262626;
+  align-items: center;
+}
+
+.qHover {
+}
+
+.qRaay button {
+  background: transparent;
+  border: none;
+}
+
+.qOne img {
+  padding-right: 20px;
+}
+
+.qOne h5 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 150%;
+  color: #fff;
+  display: inline-block;
+  width: 470px;
+}
+
+.qOne i {
+  font-size: 20px;
+  color: #fff;
+}
+
+.qRaay {
+  padding: 0;
+}
+
+.qHover {
+}
+
+.qHover h5 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 150%;
+  color: #c5ff66;
+  display: inline-block;
+  width: 470px;
+  padding-left: 20px;
+}
+
+.qHover p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #e6e6e6;
+  line-height: 150%;
+  width: 580px;
+  padding-left: 100px;
+}
+
+.qHover i {
+  font-size: 20px;
+  color: #c5ff66;
+}
+
+/* Qna part end */
